@@ -1,5 +1,7 @@
 # edgezip
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24577795.svg)](https://doi.org/10.5281/zenodo.24577795)
+
 A portable, integer-only context-mixing compressor in C11. Every number in the model and the coder is an integer, so
 an archive decodes to the same bytes on any CPU, compiler and in WebAssembly (earlier versions were checked
 byte-identical between arm64, x86-64 and wasm32).
@@ -39,3 +41,7 @@ a larger archive). It is stored in the archive header, so decompression needs no
 ## License
 
 MIT
+
+## Citation
+
+Razikov, S. (2026). edgezip: a portable integer-only context-mixing compressor. Zenodo. https://doi.org/10.5281/zenodo.24577795
