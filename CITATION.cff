@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "edgezip: a portable integer-only context-mixing compressor"
+version: "0.14.1"
+authors:
+  - family-names: Razikov
+    given-names: Sardor
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0007-0731-4247"
+license: MIT
+repository-code: "https://github.com/SRKRZ23/edgezip"
+keywords:
+  - lossless compression
+  - context mixing
+  - enwik9
+  - Large Text Compression Benchmark

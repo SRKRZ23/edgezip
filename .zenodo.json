@@ -1,0 +1,8 @@
+{
+  "title": "edgezip: a portable integer-only context-mixing compressor",
+  "upload_type": "software",
+  "creators": [{"name": "Razikov, Sardor", "affiliation": "Independent Researcher", "orcid": "0009-0007-0731-4247"}],
+  "license": "MIT",
+  "keywords": ["lossless compression", "context mixing", "enwik9", "Large Text Compression Benchmark", "integer arithmetic", "WebAssembly"],
+  "description": "<p>edgezip is a lossless text compressor written in integer-only C11, so an archive decodes to the same bytes on any CPU, compiler and in WebAssembly. Context mixing in the PAQ/lpaq family (hashed order 0-6 and word models with bit-history states, two match models, an online integer mixer, APM stages) plus a reversible word transform; several model changes were found by an LLM-driven evolutionary search and kept only when they reduced size on held-out data and decoded exactly.</p><p>Large Text Compression Benchmark (enwik9): 143,687,928 bytes compressed + 15,945 bytes decompressor = 143,703,873 total; decode verified exact; 15,193 s / 15,404 s, one thread, 21.2 GB.</p>"
+}
